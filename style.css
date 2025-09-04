@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap');
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #28293E;
+}
+
+.wrapper {
+    width: 1100px;
+    margin: auto;
+    position: relative;
+}
+
+.logo a {
+    font-size: 20px;
+    font-weight: 800;
+    float: left;
+    font-family: 'Poppins';
+    color: #F8F8F8;
+}
+
+.menu {
+    float: right;
+}
+
+nav {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky; 
+    top: 0;
+    background: #28293E;
+    z-index: 1;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    color: #F8F8F8;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #EF6D58
+}
+
+section {
+    margin: auto;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.kolom {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.kolom .nama {
+    font-size: 55px;
+    font-weight: bold;
+    margin: 26px;
+    color: #F8F8F8;
+}
+
+.about{
+    font-size: 55px;
+    font-weight: bold;
+    margin: 26px;
+    color: #EF6D58;
+    
+}
+
+.kolom .about1{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 26px;
+    color: #F8F8F8;;
+}
+
+.nama span{
+    color: #EF6D58;
+  }
+
+.kolom .deskripsi{
+    font-weight: normal;
+    margin: 30px;
+    font-size: 18px;
+    color: #F8F8F8;
+}
+
+.gambar2{
+    width: 400px;
+    height: 488px;
+    border-radius: 4%;
+  }
+
+.kolom .subjudul{
+    font-size: 30px;
+    color: #EF6D58
+}
+
+.awan{ 
+    position: absolute;
+}
+
+#awan0{
+    left: -440px;
+    top: 400px;
+    width: 148px;
+    height: 148px;
+    rotate: 57deg;
+}
+
+#contact {
+    padding:50px 0px 50px 0px;
+}
+
+.tengah {
+    text-align: center;
+    width: 100%;
+    font-size: 40px;
+    color: #F8F8F8;
+}
+
+.porto-list {
+    width: 100%;
+    position: abs;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 20px;
+}
+
+.portfolio-container {
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  margin: 20px auto;
+}
+
+.portfolio-slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.portfolio-item {
+  min-width: 33.33%; /* 3 project dalam 1 layar */
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+}
+
+.portfolio-item p {
+  color: #fff; /* putih */
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.portfolio-item img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.portfolio-item img:hover {
+  transform: scale(1.05);
+}
+
+.prev, .next {
+  position: absolute;
+  top: 45%;
+  width: 40px;   
+  height: 40px;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 50%; /* bulat sempurna */
+  transition: background 0.3s;
+}
+
+.prev:hover, .next:hover {
+  background: rgba(255,255,255,0.8);
+  color: #000;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+.hiasan {
+    position: relative;
+} 
+
+.star{ 
+    position: absolute;
+}
+
+#star_1{
+    left: -1050px;
+    top: -60px;
+    width: 148px;
+    height: 148px;
+}
+
+#contact {
+    padding:50px 0px 50px 0px;
+}
+
+.footer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.container {
+    position: relative;
+} 
+
+.contact {
+    display: grid;
+    /* grid-template-columns: 1fr 1fr; */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+  }
+
+.contact-form div {
+  margin-bottom: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 50%;
+  padding: 0.75rem 1.3rem;
+  font-family: "Poppins", sans-serif;
+  background: var(#F8F8F8);
+  border: 1px solid var(#EF6D58);
+  border-radius: 3px;
+  resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9d9fa1;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border: 1px solid #7d7d7d;
+}
+
+.btn-submit {
+    width: 54%;
+    padding: 0.75rem 1.3rem;
+    background-color: var(#EF6D58);
+    color: #7d7d7d;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.btn-submit:hover {
+    background-color:#EF6D58;
+    color: #292929;
+}
+  
+.item{ 
+    position: absolute;
+}
+
+a.item{
+    background:#EF6D58;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 15px 40px 15px 40px;
+    color:#F8F8F8;
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 26px 40px;
+    margin-top: 30%;
+    
+}
+
+.kiri{
+    position: relative;
+} 
+
+.kiri .footer{
+    font-size: 70px;
+    font-weight: bold;
+    color: #F8F8F8;
+    left:750px;
+    top: -450px;
+}
+
+.item{ 
+    position: absolute;
+}
+
+#email {
+    left: 800px;
+    top: -320px;
+    font-size: 20px;
+    width: 259px;
+    color: #F8F8F8;
+}
+
+#email1 {
+    left: 750px;
+    top: -324px;
+    width: 36px;
+    height: 36px;
+}
+
+#linkedin {
+    left: 800px;
+    top: -256px;
+    font-size: 20px;
+    width: 259px;
+    color: #F8F8F8;
+}
+    
+#linkedin1 {
+    left: 750px;
+    top: -260px;
+    width: 36px;
+    height: 36px;
+}
+
+.tbl-submit {
+    position: relative;
+    cursor: pointer;
+} 
+
+.sosmed {
+    position: absolute;
+} 
+
+.item{ 
+    position: absolute;
+}
+
+#sosmed_0 {
+    left: 750px;
+    top: -280px;
+    width: 35px;
+    height: 35px;
+}
+
+#sosmed_1 {
+    left: 800px;
+    top:  -280px;
+    width: 35px;
+    height: 35px;
+}
+
+#sosmed_2 {
+    left: 850px;
+    top:  -280px;
+    width: 35px;
+    height: 35px;
+}
+
+#sosmed_3 {
+    left: 900px;
+    top:  -280px;
+    width: 35px;
+    height: 35px;
+}
+
+#copyright {
+    text-align: center;
+    width: 100%;
+    padding: 50px 0px 50px 0px;
+    margin-top: 50px;
+    color: #F8F8F8;
+}
+
+@media screen and (max-width: 991.98px) {
+    .wrapper {
+        width: 90%;
+    }
+
+    .logo a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav .menu {
+        width: 100%;
+        margin: 0;
+    }
+
+    nav .menu ul {
+        text-align: center;
+        margin: auto;
+        line-height: 60px;
+    }
+
+    nav .menu ul li {
+        display: inline-block;
+        float: none;
+    }
+
+    section {
+        display: block;
+    }
+
+    section img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .kartu-tutor {
+        width: 50%;
+    }
+
+    .kartu-partner {
+        width: 50%;
+    }
+}
